@@ -1,0 +1,55 @@
+.navbar {
+  background-color: skyblue;
+  color: black;
+  padding: 12px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 20px;
+}
+
+.nav-search {
+  width: 250px;
+  padding: 6px;
+  outline: none;
+  border: none;
+  height: 30px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: large;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logout-btn {
+  background-color: red;
+  color: black;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  height: 40px;
+  width: 90px;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+.search-btn {
+  margin-left: 10px;
+  padding: 6px 10px;
+  background-color: #003366;
+  color: white;
+  border: 1px solid black;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 10px;
+  height: 35px;
+  width: 100px;
+}
